@@ -3,37 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Accueil- Robbie Lens photographe</title>
 </head>
 <body>
-  <div class="container">
-    <div class="logo-container"> 
-        <a href="logo">logo</a>
-    </div>
-    <div class="nav-container">
+  <header class="header">
+        <img src="assets/logo.png" alt="logo">
        <nav>
-           <a href="A propos.html">A propos</a>
-            <a href="Portfolio.html">Portfolio</a>
-      </nav>
-    </div>
-    
+           <ul class="header-nav">
+                <li ><a href="index.html" class="link">Accueil</a></li>
+                <li><a href="A propos.html" class="link">A propos</a></li>
+                <li><a href="Portfolio.html" class="link">Portfolio</a></li>
+           </ul>
+       </nav>
+    </header>
+    <main>
+      <section class="hero-section">
         <h1>A propos de Robbie Lens </h1>
         <!-- ceci est un commentaire dans body -->
         <p>Photographe depuis plus de 5 ans, je réalise des reportages aux photos dynamiques et pertinentes pour vos projets de communication. <b> Créativité, qualité, et sérénité pour vous ! Je gère tout, depuis la direction artistique, la réalisation du reportage, jusqu’à la livraison de vos photos retouchées, prêtes à l'emploi." ;</p>
-         <img src="assets/gros-plan-tourne-en-studio-de-la-belle-jeune-modele-de-femme-metisse-aux-cheveux-noirs-boucles.jpg" width="50%" title="Alors, envie de vous balader n'est-ce pas ?" alt="profil">
-         <BUtton>Voir plus? CV</BUtton>
-         <h2>Services</h2>
-            <ul>
-                 <li>Portrait seul ou à plusieurs,</li>
-                 <li>Shooting mode,</li>
-                 <li>Retouches sur mesure,</li>
-                 <li>Développement.</li>
-            </ul>
-           
-        <form id="Task-form"></form>
-        <a href="https://x.com">x</a>
-        <a href="https://instagram.com">instagram</a>
- </div>
+         <img src="assets/téléchargement.jpeg" title="Alors, envie de vous balader n'est-ce pas ?" alt="profil">
+
+         <a href="#formulaire-contact" class="btn-contact">Un projet ? Écrivez-moi</a>
+
+      </section>
+      <section class="second-section">
+         <h2>Mon premier projet</h2>
+            <img src="assets/téléchargement (1).jpeg" alt="paysage" title="voir la photo">
+            <img src="assets/téléchargement (1).jpeg" alt="paysage"title="voir la photo">
+            <img src="assets/téléchargement (1).jpeg" alt="paysage"title="voir la photo">
+            <img src="assets/téléchargement (2).jpeg" alt="paysage"title="voir la photo">
+            <img src="assets/téléchargement (2).jpeg" alt="paysage"title="voir la photo">
+            <img src="assets/téléchargement (2).jpeg" alt="paysage"title="voir la photo">
+        </section>
+        <section class="tairtière-section">
+        <h2>Parlons de votre Projet</h2>
+
+            <form id="formulaire-contact" class="contact-form">
+                <label for="nom">nom</label>
+                 <input type="nom" id="nom" name="nom" required>
+
+                 <label for="email">Votre email</label>
+                 <input type="email" id="email" name="email" required>
+
+                 <label for="message">Votre message</label>
+                 <textarea id="message" name="message"  required></textarea>
+
+                 <button type="submit">Envoyer</button>
+            </form>
+        </section>
+   </main>     
+   <footer>
+        <img src="assets/logo.png" alt="logo">
+        <img src="assets/twitter.png" alt="x">
+        <img src="assets/instagram.png" alt="instagram"> 
+   </footer>       
     <script src="app.js"></script>
 </body>
 </html>
