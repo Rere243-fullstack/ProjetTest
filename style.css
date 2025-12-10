@@ -12,6 +12,23 @@
     text-decoration: none;
     color: black;
 }
+/*Partie main hero-section*/
+.hero{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 80px;
+  gap: 40px;
+  background-color: #3730a3; 
+  color:white; 
+}
+.hero-content{
+  max-width: 50%;
+}
+.hero img{
+  width: 400px;
+  border-radius: 10%;
+}
 /*Formuaire*/
 .contact-form {
   max-width: 400px;
