@@ -19,7 +19,7 @@
   justify-content: space-between;
   padding: 50px 80px;
   gap: 40px;
-  background-color: #3730a3; 
+  background-color: #0a0734; 
   color:white; 
 }
 .hero-content{
@@ -29,50 +29,68 @@
   width: 400px;
   border-radius: 10%;
 }
+.hero-title{
+  color: #9a96ee;
+  font-size: 50px;
+}
+.hero-two{
+ color: #9a96ee; 
+}
+.second-title{
+   text-align: center;
+}
+.tertiere-section{
+  background-color: #0a0734; 
+  color:white; 
+}
+h2{
+  text-align: center;
+}
 /*Formuaire*/
 .contact-form {
-  max-width: 400px;
-  margin: 40px auto;
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  font-family: Arial, sans-serif;
+ text-align: center;
 }
 
-.contact-form label {
-  font-weight: bold;
+/* NOM + EMAIL côte à côte */
+.ligne {
+  
 }
 
+/* Chaque bloc prend un espace équilibré */
+.champ {
+  flex: 2;
+}
+
+/* Style des inputs */
 .contact-form input,
 .contact-form textarea {
-  padding: 12px;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  font-size: 16px;
-  width: 100%;
+ 
 }
 
-.contact-form textarea {
-  height: 120px;
-  resize: vertical;
+textarea {
+  
 }
 
+/* Bouton */
 .contact-form button {
-  padding: 12px 20px;
-  background-color: #4f46e5; /* violet moderne */
+  display: flex;
+  width: 150px;
+  padding: 12px;
+  background: #835ee9;
   color: white;
   border: none;
-  border-radius: 8px;
+  border-radius: 10px;
   font-size: 18px;
   cursor: pointer;
   transition: 0.3s;
 }
 
 .contact-form button:hover {
-  background-color: #3730a3;
+  background: #7e3aea;
 }
 
 
+/*Bouton ecrire un projet*/
 .btn {
   display: inline-block;
   padding: 10px 20px;
